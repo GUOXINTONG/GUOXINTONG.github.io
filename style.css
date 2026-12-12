@@ -129,6 +129,7 @@ h2{font:400 32px/1.2 var(--serif);letter-spacing:-.5px;margin:0}
 .venue.accepted{color:var(--olive);background:var(--olive-soft);border-color:var(--olive-line)}
 .venue.accepted::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:8px;vertical-align:2px}
 .venue.submission{color:var(--kraft);background:var(--kraft-soft);border-color:var(--kraft-line)}
+.venue.preprint{color:var(--body);background:var(--sunken);border-color:var(--line-strong)}
 .paper-category{font:500 10px var(--mono);letter-spacing:1px;color:var(--muted)}
 .paper h3{font:500 21px/1.35 var(--serif);letter-spacing:-.2px;margin:0 0 10px}
 .authors{font-size:12.5px;line-height:1.75;color:var(--muted);margin:0 0 8px}
@@ -145,6 +146,18 @@ summary{cursor:pointer;width:fit-content;font-weight:500}
 summary:hover{color:var(--accent)}
 details p{font-size:13.5px;line-height:1.75;border-left:2px solid var(--accent-line);padding-left:14px;color:var(--body);margin:10px 0 0}
 .publication-note,.project-note{font-size:11px;color:var(--muted);margin:6px 0 0}
+.publication-note a{color:var(--accent);font-weight:500}
+.publication-note a:hover{color:var(--accent-hover)}
+.earlier-work{margin:28px 0 14px;padding:20px 24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.earlier-title{font:500 10px var(--mono);letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.earlier-list{list-style:none;margin:0;padding:0}
+.earlier-list li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line-soft)}
+.earlier-list li:first-child{border-top:0}
+.earlier-year{font:500 11.5px var(--mono);color:var(--muted);padding-top:3px}
+.earlier-list a{font:500 16.5px/1.4 var(--serif);color:var(--ink)}
+.earlier-list a:hover{color:var(--accent)}
+.earlier-list .authors{margin:4px 0 2px}
+.earlier-venue{font-size:12px;font-style:italic;color:var(--body);margin:0}
 
 /* Projects */
 .projects-intro{font-size:14.5px;color:var(--body);margin:-6px 0 22px;max-width:640px}
@@ -241,6 +254,8 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:15px;pa
   .education-grid{grid-template-columns:1fr}
 }
 @media(max-width:600px){
+  .earlier-work{padding:16px}
+  .earlier-list li{grid-template-columns:1fr;gap:4px}
   main,footer,.header-inner{padding-left:16px;padding-right:16px}
   html{scroll-padding-top:120px}
   nav{font-size:12.5px;margin-left:-8px}nav a{padding:6px 8px}
