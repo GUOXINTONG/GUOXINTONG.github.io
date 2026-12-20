@@ -5,7 +5,7 @@ Repository: https://github.com/GUOXINTONG/GUOXINTONG.github.io
 
 Research interests: **Streaming Video Understanding** and **Omni full-duplex models** (both current).
 
-Publications: AURA 2.0 (arXiv 2026, co-first author), AURA (ICLR 2027 submission, co-first author), MemInStream (arXiv 2026), FastBench (ICLR 2027 submission; not an acceptance claim), X-Stream (ECCV 2026), PhoStream (ICML 2026), plus two earlier image-retrieval papers (CWIT 2019, Information 2022). Reference list: [Google Scholar](https://scholar.google.com/citations?user=56UUeB8AAAAJ&hl=en).
+Publications: AURA 2.0 (arXiv 2026, co-first author), AURA (ICLR 2027, co-first author), MemInStream (arXiv 2026), FastBench (ICLR 2027 submission; not an acceptance claim), X-Stream (ECCV 2026), PhoStream (ICML 2026), plus two earlier image-retrieval papers (CWIT 2019, Information 2022). Reference list: [Google Scholar](https://scholar.google.com/citations?user=56UUeB8AAAAJ&hl=en).
 
 ## Editing
 
@@ -26,7 +26,7 @@ External Google Fonts have local fallbacks. No tokens or credentials belong in t
 
 ## Content provenance
 
-Paper titles, author order, and technical summaries were checked against the supplied arXiv pages on 2026-10-24. Conference labels follow the owner; ICML and ECCV labels are also present on the linked project resources. AURA and FastBench ICLR 2027 submission statuses were supplied by the owner; neither implies acceptance. Paper figures are owner-supplied aura.jpg, phostream.jpg, xstream.jpg, and fastbench.png, displayed without cropping. Experience and education were read from the owner’s LinkedIn profile on 2026-10-24: https://www.linkedin.com/in/xintong-terry-guo/. Biography uses the supplied Chinese name 郭欣桐 and English name Terry.
+Paper titles, author order, and technical summaries were checked against the supplied arXiv pages on 2026-10-24. Conference labels follow the owner; ICML and ECCV labels are also present on the linked project resources. AURA was accepted to ICLR 2027 (owner, 2026-12-20). The FastBench ICLR 2027 submission status was supplied by the owner and does not imply acceptance. Paper figures are owner-supplied aura.jpg, phostream.jpg, xstream.jpg, and fastbench.png, displayed without cropping. Experience and education were read from the owner’s LinkedIn profile on 2026-10-24: https://www.linkedin.com/in/xintong-terry-guo/. Biography uses the supplied Chinese name 郭欣桐 and English name Terry.
 
 AURA 2.0 and MemInStream were added on 2026-12-11 from the Google Scholar profile; titles, author order, co-first marks (AURA 2.0: Shuhan Li, Huankang Guan, Xintong Guo, Yang Bo, Yuyang He, Dunyuan Xu, Jingyan Chen), and code/project/model links were checked against the arXiv PDFs. Scholar lists AURA 2.0 under both its working title and its arXiv title; the site uses the arXiv title. Their figures, aura2.jpg (AURA 2.0 framework overview) and meminstream.jpg (MemInStream teaser, Figure 1), are taken from the arXiv papers and resized only. The two earlier papers were checked against Crossref (DOIs 10.1109/CWIT.2019.8929919 and 10.3390/info13030106).
 
